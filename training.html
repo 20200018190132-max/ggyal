@@ -1,0 +1,528 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills & Training - Bhutan Career Connect</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* SKILLS AND TRAINING ITEM BARS */
+
+        .skills-container,
+        .training-list,
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .skill-card,
+        .training-item,
+        .info-card {
+            background: white;
+            padding: 28px 22px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+            border-bottom: 5px solid #078b8b;
+            transition: 0.3s;
+            text-align: center;
+        }
+
+        .skill-card:hover,
+        .training-item:hover,
+        .info-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+        }
+
+        .skill-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .skill-card h3,
+        .training-item h3,
+        .info-card h3 {
+            color: #064b78;
+            margin-bottom: 15px;
+        }
+
+        .skill-card p,
+        .training-item p,
+        .info-card p {
+            line-height: 1.7;
+        }
+
+        .skill-card a,
+        .training-item a {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: #078b8b;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .skill-card a:hover,
+        .training-item a:hover {
+            background: #064b78;
+        }
+
+        /* GOOGLE MAPS INSIDE SKILL CARDS */
+
+        .skill-card .skill-map {
+            width: 100% !important;
+            height: 270px !important;
+            min-height: 270px !important;
+            max-height: 270px !important;
+            border: none;
+            border-radius: 15px;
+            margin-top: 15px;
+            display: block;
+        }
+
+        /* GOOGLE MAPS INSIDE TRAINING CARDS */
+
+        .training-map {
+            width: 100%;
+            height: 200px;
+            border: 0;
+            border-radius: 12px;
+            margin: 15px 0;
+        }
+
+        .training-list {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .info-grid {
+            grid-template-columns: repeat(3, 1fr);
+        }
+
+        .unemployment h2 {
+            margin-top: 25px;
+        }
+
+        .unemployment ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .unemployment .info-grid {
+            margin-bottom: 35px;
+        }
+
+        @media (max-width: 800px) {
+            .skills-container,
+            .info-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 550px) {
+            .skills-container,
+            .training-list,
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Bhutan Career Connect</h1>
+    <p>Connecting People With Opportunities</p>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="job oppurtunities.html">Find Jobs</a>
+        <a href="training.html">Skills & Training</a>
+        <a href="about us.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="learnmore.html">Learn More</a>
+        <a href="resume.html">Upload Resume</a>
+        <a href="rating.html">Ratings</a>
+    </nav>
+</header>
+
+<main>
+
+    <!-- HERO SECTION -->
+
+    <section class="training-hero">
+        <h2>Skills & Training</h2>
+        <p>Learn new skills, improve your knowledge and prepare for your future career.</p>
+    </section>
+
+    <!-- WHY SKILLS ARE IMPORTANT -->
+
+    <section class="training-section">
+
+        <h2>Why Are Skills Important?</h2>
+
+        <div class="info-grid">
+
+            <div class="info-card">
+                <h3>🎯 Better Job Opportunities</h3>
+                <p>
+                    Having useful skills can improve people's chances
+                    of finding suitable employment.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <h3>💡 More Knowledge</h3>
+                <p>
+                    Learning new skills helps people gain knowledge
+                    and understand different areas of work.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <h3>🌟 Greater Confidence</h3>
+                <p>
+                    Developing abilities helps individuals become
+                    more confident and independent.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- IMPORTANT SKILLS TO DEVELOP -->
+
+    <section class="skills-section">
+
+        <h2>Important Skills to Develop</h2>
+
+        <div class="skills-container">
+
+            <!-- COMPUTER SKILLS -->
+
+            <div class="skill-card">
+                <div class="skill-icon">💻</div>
+                <h3>Computer Skills</h3>
+                <p>
+                    Learn how to use computers, Microsoft Office,
+                    the internet and basic digital tools.
+                </p>
+
+                <iframe class="skill-map"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3539.973737176199!2d89.63194707418236!3d27.47007697631904!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39e1941a7f6def65%3A0xd31ffaa3e4e7b7aa!2sRigsum%20Institute%20of%20IT%20%26%20Management!5e0!3m2!1sen!2sbt!4v1798171383225!5m2!1sen!2sbt"
+                    loading="lazy"
+                    allowfullscreen
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    title="Rigsum Institute of IT and Management">
+                </iframe>
+
+                <a href="https://theyong.org/courses/digital-skills-essentials"
+                   target="_blank" rel="noopener noreferrer">
+                    Learn More
+                </a>
+            </div>
+
+            <!-- COMMUNICATION SKILLS -->
+
+            <div class="skill-card">
+                <div class="skill-icon">🗣️</div>
+                <h3>Communication Skills</h3>
+                <p>
+                    Improve speaking, writing, listening and
+                    teamwork abilities.
+                </p>
+
+                <iframe class="skill-map"
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3539.876281044674!2d89.63411397418255!3d27.47311077631839!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39e1941712283145%3A0x5da5ecb8e531f965!2sBodhi%20Media%20%26%20Communications%20Institute!5e0!3m2!1sen!2sbt!4v1798171921437!5m2!1sen!2sbt" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    loading="lazy"
+                    title="Communication training locations">
+                </iframe>
+
+                <a href="https://theyong.org/courses"
+                   target="_blank" rel="noopener noreferrer">
+                    Learn More
+                </a>
+            </div>
+
+            <!-- TEAMWORK -->
+
+            <div class="skill-card">
+                <div class="skill-icon">🤝</div>
+                <h3>Teamwork</h3>
+                <p>
+                    Learn how to cooperate with others,
+                    share ideas and solve problems together.
+                </p>
+
+                <iframe class="skill-map"
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3539.8835701995513!2d89.63663777418246!3d27.472883876317745!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39e19416aac00001%3A0x660253bfc1cf26d5!2sNobleProg!5e0!3m2!1sen!2sbt!4v1798172118420!5m2!1sen!2sbt" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    loading="lazy"
+                    title="Teamwork training locations">
+                </iframe>
+
+                <a href="https://www.open.edu/openlearn/money-business/facilitating-group-discussions/content-section-0"
+                   target="_blank" rel="noopener noreferrer">
+                    Learn More
+                </a>
+            </div>
+
+            <!-- CREATIVE SKILLS -->
+
+            <div class="skill-card">
+                <div class="skill-icon">🎨</div>
+                <h3>Creative Skills</h3>
+                <p>
+                    Develop creativity through designing,
+                    drawing, photography and other activities.
+                </p>
+
+                <iframe class="skill-map"
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3540.2028924704405!2d89.64039207418212!3d27.462942176323644!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd53e1c2013c4d6b%3A0x98b6f294dbff534a!2sITPL%20(Institute%20of%20Technology%20and%20Professional%20Learning)!5e0!3m2!1sen!2sbt!4v1798172236413!5m2!1sen!2sbt" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    loading="lazy"
+                    title="Creative skills training locations">
+                </iframe>
+
+                <a href="https://www.learnfree.org/"
+                   target="_blank" rel="noopener noreferrer">
+                    Learn More
+                </a>
+            </div>
+
+            <!-- BUSINESS SKILLS -->
+
+            <div class="skill-card">
+                <div class="skill-icon">📊</div>
+                <h3>Business Skills</h3>
+                <p>
+                    Understand business management,
+                    financial planning and entrepreneurship.
+                </p>
+
+                <iframe class="skill-map"
+                    
+                    loading="lazy"
+                    title="Business training locations">
+                </iframe>
+
+                <a href="https://www.life-global.org/"
+                   target="_blank" rel="noopener noreferrer">
+                    Learn More
+                </a>
+            </div>
+
+            <!-- TECHNICAL SKILLS -->
+
+            <div class="skill-card">
+                <div class="skill-icon">🔧</div>
+                <h3>Technical Skills</h3>
+                <p>
+                    Develop practical abilities in areas such as
+                    construction, electrical work and repairs.
+                </p>
+
+                <iframe class="skill-map"
+                    
+                    loading="lazy"
+                    title="Technical training locations">
+                </iframe>
+
+                <a href="https://skillsbuild.org/"
+                   target="_blank" rel="noopener noreferrer">
+                    Learn More
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- TRAINING OPPORTUNITIES -->
+
+    <section class="training-section">
+
+        <h2>Training Opportunities in Bhutan</h2>
+
+        <p>
+            People in Bhutan can explore different training programmes
+            to improve their knowledge and develop professional skills.
+        </p>
+
+        <div class="training-list">
+
+            <div class="training-item">
+                <h3>🏗️ Technical and Vocational Training</h3>
+                <p>
+                    Learn practical skills such as electrical work,
+                    construction, hospitality and mechanical services.
+                </p>
+
+                <iframe class="training-map"
+                    src="https://maps.google.com/maps?q=technical%20vocational%20training%20Bhutan&output=embed"
+                    loading="lazy"
+                    title="Technical and vocational training locations in Bhutan">
+                </iframe>
+            </div>
+
+            <div class="training-item">
+                <h3>💻 Digital Skills Training</h3>
+                <p>
+                    Develop computer knowledge, coding skills,
+                    graphic design and digital communication.
+                </p>
+
+                <iframe class="training-map"
+                    src="https://maps.google.com/maps?q=digital%20skills%20training%20Bhutan&output=embed"
+                    loading="lazy"
+                    title="Digital skills training locations in Bhutan">
+                </iframe>
+            </div>
+
+            <div class="training-item">
+                <h3>📈 Entrepreneurship Training</h3>
+                <p>
+                    Learn how to start a business, manage money
+                    and develop business ideas.
+                </p>
+
+                <iframe class="training-map"
+                    src="https://maps.google.com/maps?q=entrepreneurship%20training%20Bhutan&output=embed"
+                    loading="lazy"
+                    title="Entrepreneurship training locations in Bhutan">
+                </iframe>
+            </div>
+
+            <div class="training-item">
+                <h3>🏨 Hospitality Training</h3>
+                <p>
+                    Improve customer service, cooking, hotel management
+                    and tourism-related skills.
+                </p>
+
+                <iframe class="training-map"
+                    src="https://maps.google.com/maps?q=hospitality%20training%20Bhutan&output=embed"
+                    loading="lazy"
+                    title="Hospitality training locations in Bhutan">
+                </iframe>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- UNDERSTANDING UNEMPLOYMENT -->
+
+    <section class="training-section unemployment">
+
+        <h2>Understanding Unemployment</h2>
+
+        <p>
+            Unemployment occurs when people who are willing and able
+            to work cannot find suitable jobs. It can affect individuals,
+            families and the economy.
+        </p>
+
+        <h2>Some Causes of Unemployment</h2>
+
+        <div class="info-grid">
+
+            <div class="info-card">
+                <h3>📉 Limited Job Opportunities</h3>
+                <p>
+                    There may not be enough suitable vacancies
+                    for everyone looking for work.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <h3>🎓 Lack of Experience</h3>
+                <p>
+                    Some employers look for people who already
+                    have experience in a particular field.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <h3>🛠️ Lack of Skills</h3>
+                <p>
+                    People may not have the skills or training
+                    required for certain jobs.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <h3>💻 Technology Changes</h3>
+                <p>
+                    New technology can change the types of jobs
+                    available and the skills workers need.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <h3>📚 Education Mismatch</h3>
+                <p>
+                    Sometimes people's education does not match
+                    the requirements of available jobs.
+                </p>
+            </div>
+
+        </div>
+
+        <h2>How Can Training Help?</h2>
+
+        <div class="info-grid">
+
+            <div class="info-card">
+                <h3>📖 Gain Knowledge</h3>
+                <p>
+                    Training teaches people useful information
+                    for different careers.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <h3>🔧 Develop Skills</h3>
+                <p>
+                    Practical training helps people improve
+                    their abilities and prepare for work.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <h3>🚀 Prepare for the Future</h3>
+                <p>
+                    Learning new skills helps people prepare
+                    for changing job opportunities.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FINAL MESSAGE -->
+
+    <section class="training-ending">
+
+        <h2>Keep Learning, Keep Growing!</h2>
+
+        <p>
+            Every new skill is a step towards a better future.
+            Start learning today and prepare yourself for tomorrow's opportunities.
+        </p>
+
+        <a href="job oppurtunities.html">Explore Jobs</a>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Bhutan Career Connect. All Rights Reserved.</p>
+    <p>Created by Young Coders in Bhutan.</p>
+</footer>
+
+</body>
+</html>

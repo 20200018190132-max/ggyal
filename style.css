@@ -1,0 +1,481 @@
+
+/* =========================
+   BHUTAN CAREER CONNECT
+   GENERAL DESIGN
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6fa;
+    color: #252525;
+}
+
+/* HEADER */
+
+header {
+    background: linear-gradient(120deg, #e5a323, #d62828);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 45px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 17px;
+}
+
+/* NAVIGATION BAR */
+
+nav {
+    background: #17243b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    padding: 18px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffc247;
+    transform: translateY(-2px);
+}
+
+/* HOME SECTION */
+
+.hero {
+    background:
+    linear-gradient(rgba(0,0,0,0.55),
+    rgba(0,0,0,0.55)),
+    url("images/logg.png");
+
+    background-size: cover;
+    background-position: center;
+    min-height: 500px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+    padding: 50px 20px;
+}
+
+.hero h2 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 650px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+/* BUTTON */
+
+.btn {
+    display: inline-block;
+    background: #e6a323;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #d62828;
+    transform: scale(1.05);
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 32px;
+    color: #bd2929;
+    margin-bottom: 25px;
+}
+
+/* ITEM CONTAINERS */
+
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+/* AVAILABLE JOBS SECTION */
+
+#jobs {
+    background: #f0f4f8;
+}
+
+#jobs > p {
+    margin-bottom: 30px;
+}
+
+/* JOB ITEM CARDS */
+
+.job-card {
+    background: white;
+    width: 300px;
+    min-height: 450px;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: left;
+    overflow: hidden;
+    border-left: 5px solid #168653;
+
+    box-shadow: 0 5px 18px rgba(0,0,0,0.10);
+
+    transition: 0.3s;
+}
+
+.job-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* FULL TIME LABEL */
+
+.job-type {
+    display: inline-block;
+    background: #168653;
+    color: white;
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* JOB ICONS */
+
+.job-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+/* JOB TITLES */
+
+.job-card h3 {
+    color: #168653;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.job-card h4 {
+    color: #444;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.job-card p {
+    font-size: 15px;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+/* APPLY NOW BUTTON */
+
+.job-card .apply-btn {
+    display: inline-block;
+    background: #168653;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.job-card .apply-btn:hover {
+    background: #e87532;
+}
+
+/* VIEW DETAILS BUTTON */
+
+.job-card .details-btn {
+    display: inline-block;
+    background: #ff803d;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.job-card .details-btn:hover {
+    background: #d62828;
+}
+
+/* SKILLS AND TRAINING */
+
+#training {
+    background: #fff0d6;
+}
+
+#training .job-card {
+    min-height: 190px;
+}
+
+/* UNEMPLOYMENT SECTION */
+
+#unemployment {
+    background: #f4f6fa;
+}
+
+#unemployment h3 {
+    color: #17243b;
+    margin: 25px 0 15px;
+}
+
+#unemployment ul {
+    display: inline-block;
+    text-align: left;
+    line-height: 2;
+    margin-bottom: 15px;
+}
+
+/* CONTACT FORM */
+
+form {
+    background: white;
+    max-width: 600px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.10);
+
+    text-align: left;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d4d4d4;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #d62828;
+    box-shadow: 0 0 5px rgba(214,40,40,0.2);
+}
+
+textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+/* SUBMIT BUTTON */
+
+button {
+    width: 100%;
+    background: #d62828;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+
+    font-size: 17px;
+    font-weight: bold;
+
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #17243b;
+}
+
+/* ABOUT US */
+
+#about {
+    background: #fff0d6;
+}
+
+#about p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+/* FOOTER */
+
+footer {
+    background: #17243b;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    line-height: 2;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media screen and (max-width: 768px) {
+
+    header h1 {
+        font-size: 35px;
+    }
+
+    nav {
+        gap: 18px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+
+    .hero h2 {
+        font-size: 32px;
+    }
+
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .job-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    section {
+        padding: 45px 5%;
+    }
+
+    form {
+        padding: 22px;
+    }
+}
+/* FIX JOB CARD SPACING */
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(250px, 1fr));
+    gap: 25px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.job-card {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    min-width: 0;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+    .container {
+        grid-template-columns: repeat(2, minmax(220px, 1fr));
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .container {
+        grid-template-columns: 1fr;
+        padding: 0 15px;
+    }
+}
+
+.find-jobs .btn {
+    display: inline-block;
+    margin-top: 25px;
+}
+
+
+
+.how-to-use .container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+@media (max-width: 800px) {
+    .how-to-use .container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .how-to-use .container {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+.logo {
+    text-align: center;
+    padding: 15px;
+}
+
+.logo img {
+    width: 180px;
+    height: auto;
+    object-fit: contain;
+}
+
+
+
